@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hospital visit card · 就诊信息卡</title>
+<style>
+@page{size:A4;margin:15mm}
+*{box-sizing:border-box}
+body{font:15px/1.45 Arial,"Microsoft YaHei",sans-serif;color:#16344a;margin:1em auto;padding:0 1em;max-width:680px}
+header,footer{display:flex;justify-content:space-between;align-items:center;border-top:3px solid #11675e;padding-top:10px;gap:1em}
+header,h2{color:#11675e;font-weight:bold;letter-spacing:1px;font-size:14px}
+h1{font-size:31px;line-height:1.2;margin:18px 0 6px}
+h2{margin:22px 0 8px;border-bottom:1px solid;padding-bottom:5px}
+p{margin:6px 0}
+div{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+div span{display:block;font-size:14px;border-bottom:1px solid #889eaa;padding-bottom:26px}
+.wide{grid-column:1/-1}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:10px 0;border-bottom:1px solid #d6dfe3}
+b{font-size:16px}
+footer{font-size:12px;margin-top:24px}
+@media print{body{margin:0;padding:0}}
+@media screen and (max-width:520px){div,section{grid-template-columns:1fr;gap:6px}}
+</style>
+<header>ClearCare China <span>EN / 中文 &nbsp; 01</span></header>
+<h1>Hospital visit card · 就诊信息卡</h1>
+<p>Copy the details from your booking. Confirm the campus before travelling.</p>
+<h2>01 &nbsp; DESTINATION &nbsp; 就诊地点</h2>
+<div>
+<span>Hospital in Chinese · 医院中文名</span><span>Campus · 院区</span>
+<span class="wide">Street address and entrance · 详细地址和入口</span>
+<span>Appointment date and time · 预约日期和时间</span><span>Arrive by · 最晚报到时间</span>
+<span>Department · 科室</span><span>Building, floor and room · 楼号、楼层和诊室</span>
+</div>
+<h2>02 &nbsp; AT THE DESK &nbsp; 到院问询</h2>
+<section>I have an appointment. Is this the correct campus?<b lang="zh">我有预约。请问我来对院区了吗？</b></section>
+<section>Where do I check in? Please write down the building and room.<b lang="zh">请问在哪里报到？麻烦写一下楼号和诊室号。</b></section>
+<section>Is interpretation available? Is there a fee?<b lang="zh">请问有口译服务吗？需要收费吗？</b></section>
+<section>How will I know when it is my turn?<b lang="zh">请问我怎么知道轮到我了？</b></section>
+<section>Where can I get an itemized bill and an invoice?<b lang="zh">请问在哪里可以拿到费用明细和发票？</b></section>
+<h2>03 &nbsp; BEFORE YOU LEAVE &nbsp; 离院前确认</h2>
+<div>
+<span>Reports · 取报告时间和方式</span><span>Contact desk and number · 联系窗口和电话</span>
+<span class="wide">Next appointment or other instructions · 下次预约或其他安排</span>
+</div>
+<footer><span>Keep your completed card private. 请妥善保管填写后的卡片。</span><span>ClearCare China · Visit kit</span></footer>
+</html>
