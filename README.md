@@ -13,11 +13,23 @@ Going to a hospital in China with an appointment message in English? Use this ca
 > 请问我的预约在哪个院区？可以发给我具体地址和入口名称吗？<br>
 > Which campus is my appointment at? Could you send the street address and entrance name?
 
+## Planning a visit
+
+Each guide includes a message you can show or send to the hospital in Chinese.
+
+| What do you need to do? | Start here |
+| --- | --- |
+| Book with a passport or deal with a missing SMS code | [Hospital appointments in Shanghai and Beijing](guides/booking-with-a-passport.md) |
+| Speak to the doctor in English | [Check the consultation language and arrange an interpreter](guides/english-speaking-doctors.md) |
+| Book a health check on a short trip | [Shanghai checkups and English reports after departure](guides/shanghai-health-checkup.md) |
+| Compare two dental implant estimates | [Ask what the Shanghai quote includes and how many visits to plan](guides/shanghai-dental-implant-quote.md) |
+| Find the clinic name on a referral | [Headache clinics and neurology in Shanghai](guides/shanghai-headache-clinic.md) |
+
 ## Finding a name to confirm
 
-ClearCare China maintains this kit and the directories below. Look up a name, then confirm the details with the hospital.
+[ClearCareChina.com](https://clearcarechina.com/) maintains this kit and the directories below. Look up a name, then confirm the details with the hospital.
 
-- [Shanghai hospital names and addresses](https://clearcarechina.com/hospitals/city-directory/shanghai)
+- Check hospital names and addresses in [Shanghai](https://clearcarechina.com/hospitals/city-directory/shanghai), [Beijing](https://clearcarechina.com/hospitals/city-directory/beijing) or [another city](https://clearcarechina.com/hospitals/city-directory).
 - Browse departments by hospital in [Shanghai](https://clearcarechina.com/hospitals/city-directory/shanghai-doctors) or [Beijing](https://clearcarechina.com/hospitals/city-directory/beijing-doctors).
 
 ## For student offices, relocation teams and volunteers
@@ -28,7 +40,7 @@ Please suggest wording corrections using fictional examples. **Never post comple
 
 ## 中文说明
 
-这是一张给来华访客和陪同人员使用的中英双语就诊卡。出发前请按预约信息填写院区、地址、入口和签到时间。到院后可指着中文短句向工作人员询问。学校、企业和志愿者可以打印空白卡，或按本地情况修改。请勿公开上传填写后的卡片或个人资料。
+这套工具由 ClearCareChina.com 维护，包含中英双语就诊卡和就诊准备指南。出发前请按预约信息填写院区、地址、入口和签到时间。到院后可指着中文短句向工作人员询问。学校、企业和志愿者可以打印空白卡，或按本地情况修改。请勿公开上传填写后的卡片或个人资料。
 
 ## Reuse
 
