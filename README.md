@@ -17,13 +17,22 @@ Going to a hospital in China with an appointment message in English? Use this ca
 
 Each guide includes a message you can show or send to the hospital in Chinese.
 
-| What do you need to do? | Start here |
-| --- | --- |
-| Book with a passport or deal with a missing SMS code | [Hospital appointments in Shanghai and Beijing](guides/booking-with-a-passport.md) |
-| Speak to the doctor in English | [Check the consultation language and arrange an interpreter](guides/english-speaking-doctors.md) |
-| Book a health check on a short trip | [Shanghai checkups and English reports after departure](guides/shanghai-health-checkup.md) |
-| Compare two dental implant estimates | [Ask what the Shanghai quote includes and how many visits to plan](guides/shanghai-dental-implant-quote.md) |
-| Find the clinic name on a referral | [Headache clinics and neurology in Shanghai](guides/shanghai-headache-clinic.md) |
+### Before you book
+
+- [Book with a passport in Shanghai or Beijing](guides/booking-with-a-passport.md) if the booking form asks for a Chinese phone number or the SMS code never arrives.
+- [Match hospital departments in English and Chinese](guides/hospital-departments-in-chinese.md) when the booking menu differs from a referral. See [Headache Clinic vs Neurology in Shanghai](guides/shanghai-headache-clinic.md) for a worked example.
+- [Check the consultation language](guides/english-speaking-doctors.md) and ask about a medical interpreter before choosing a time.
+
+### Before the ride and at the desk
+
+- **Guangzhou** · [Which First Affiliated Hospital?](guides/guangzhou-hospital-names.md) Check the university, campus and building number.
+- **Shenzhen** · [Which Second People’s Hospital?](guides/shenzhen-hospital-names.md) Check whether Futian is part of the hospital name or only the address.
+- **At the hospital** · [Show a bilingual phrase](phrases.md) to find the registration desk, check in or request an itemized bill.
+
+### Before you fly home
+
+- [Shanghai health checkups and English reports](guides/shanghai-health-checkup.md) · Ask when the complete report will be ready and how to download it abroad.
+- [Shanghai dental implant estimates and follow-up](guides/shanghai-dental-implant-quote.md) · Compare itemized quotes before booking and get the next steps in writing before leaving.
 
 ## Finding a name to confirm
 
@@ -40,7 +49,7 @@ Please suggest wording corrections using fictional examples. **Never post comple
 
 ## 中文说明
 
-这套工具由 ClearCareChina.com 维护，包含中英双语就诊卡和就诊准备指南。出发前请按预约信息填写院区、地址、入口和签到时间。到院后可指着中文短句向工作人员询问。学校、企业和志愿者可以打印空白卡，或按本地情况修改。请勿公开上传填写后的卡片或个人资料。
+这套工具由 ClearCareChina.com 维护。预约时可查[中英科室名称](guides/hospital-departments-in-chinese.md)，出发前可核对[广州](guides/guangzhou-hospital-names.md)或[深圳](guides/shenzhen-hospital-names.md)的相似院名和院区。到院后可用就诊卡上的中文短句向工作人员询问，离境前请确认报告领取和复诊安排。学校、企业和志愿者可以打印空白卡，或按本地情况修改。请勿公开上传填写后的卡片或个人资料。
 
 ## Reuse
 

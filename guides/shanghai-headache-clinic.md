@@ -22,4 +22,4 @@ For the hospital's Chinese name, address and clinician listings, see [Jiahui Int
 
 This guide covers appointment labels. Ask a clinician about symptoms or care decisions.
 
-[Arranging language support](english-speaking-doctors.md) · [Back to the visit kit](../README.md) · Sources checked 30 December 2026
+[More department names in Chinese](hospital-departments-in-chinese.md) · [Arranging language support](english-speaking-doctors.md) · [Back to the visit kit](../README.md) · Sources checked 30 December 2026

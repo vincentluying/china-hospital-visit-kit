@@ -24,6 +24,22 @@ Ask for the expected number of appointments and the time between them. Two appoi
 > 请问可以提供一份单颗种植牙的分项报价吗？包含种植体、基台、牙冠和复诊费吗？哪些费用要面诊后才能确定？预计需要到院几次，每次之间要间隔多久？<br>
 > Could you send an itemized estimate for one tooth? Does it cover the implant, abutment, crown and follow-up fees? Which costs depend on the examination? How many visits do you expect, and how far apart?
 
+## What should I get in writing before I fly home?
+
+Give the clinic your departure date. Ask the treating dentist to write down the follow-up plan while you can still ask questions in person. Keep a copy with your travel documents.
+
+| Ask the clinic to confirm | What to write down |
+| --- | --- |
+| Next review / 下次复诊 | Date or time window, clinic, campus and whether you need to return in person |
+| Care after travel / 回国后复诊 | Which visits, if any, can take place near home and what the next dentist needs to know |
+| Records / 病历资料 | Which visit notes, images or implant details are available, in what language, and how to obtain them securely |
+| Contact from abroad / 境外联系方式 | Official contact channel, how to verify your identity abroad and any additional review fees |
+
+> 我会在［日期］离开中国。能否请医生写明下次复诊时间、是否需要回原院，以及回国复诊时需要带哪些资料？如果有资料要离境后才能拿到，请问怎样安全领取？<br>
+> I leave China on [date]. Could the dentist write down when I need a review, whether I must return here and which records to take to a dentist at home? If some documents will be ready after I leave, how can I collect them securely?
+
+If you need a record in English, ask whether the clinic can provide the full document or a summary. Keep personal records out of public posts.
+
 ## Where can I find the department name?
 
 Look for **Dental Implantology** (口腔种植科) in the ClearCareChina.com listings for [Shanghai Dental Hospital](https://clearcarechina.com/hospitals/doctors/shanghai-dental-hospital-9fdc5d) and [Tongji University's dental hospital](https://clearcarechina.com/hospitals/doctors/affiliated-dental-hospital-of-tongji-university-bb0e1a). These examples help identify the department. Confirm the campus, fees and availability with the hospital.
